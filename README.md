@@ -9,5 +9,8 @@ Needs LibreOffice installed. Tested with LibreOffice 24.2 on Linux.
 ## Install
 - **Claude Code:** `/plugin marketplace add stepspower/libreoffice-xls`, then `/plugin install libreoffice-xls@stepspower-libreoffice-xls`.
 
+## Privacy
+No data is collected, stored or sent; see [PRIVACY.md](PRIVACY.md).
+
 ## License
 Apache-2.0
