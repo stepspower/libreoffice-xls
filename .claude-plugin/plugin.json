@@ -18,5 +18,7 @@
     "spreadsheet",
     "convert"
   ],
-  "icon": "./.claude-plugin/icon.png"
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://github.com/stepspower/libreoffice-xls#readme",
+  "supportUrl": "https://github.com/stepspower/libreoffice-xls/issues"
 }
