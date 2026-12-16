@@ -1,0 +1,11 @@
+{
+  "name": "libreoffice-xls",
+  "displayName": "LibreOffice XLS",
+  "version": "0.1.0",
+  "description": "Open, read and convert Excel spreadsheets (.xls, .xlsx) with LibreOffice from the command line: CSV per sheet, .xlsx, .ods or PDF, without Excel.",
+  "author": { "name": "stepspower" },
+  "homepage": "https://github.com/stepspower/libreoffice-xls",
+  "repository": "https://github.com/stepspower/libreoffice-xls",
+  "license": "Apache-2.0",
+  "keywords": ["libreoffice", "excel", "xls", "xlsx", "csv", "spreadsheet", "convert"]
+}

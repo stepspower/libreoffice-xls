@@ -1,0 +1,8 @@
+{
+  "name": "stepspower-libreoffice-xls",
+  "description": "Open and convert Excel .xls/.xlsx files with LibreOffice from the command line.",
+  "owner": { "name": "stepspower" },
+  "plugins": [
+    { "name": "libreoffice-xls", "source": "./", "description": "Open, read and convert .xls/.xlsx files with LibreOffice: CSV per sheet, .xlsx, .ods or PDF." }
+  ]
+}
